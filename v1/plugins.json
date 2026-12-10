@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "plugins": [
+    {
+      "name": "DocumentTool",
+      "packageId": "Graphene.DocumentTool",
+      "description": "Create and edit DOCX documents: paragraphs, tables, headers/footers, charts, images.",
+      "repo": "Graphene-Lab/DocumentTool",
+      "category": "documents",
+      "license": "AGPL-3.0",
+      "version": "1.26.12.03"
+    },
+    {
+      "name": "ErpTool",
+      "packageId": "Graphene.ErpTool",
+      "description": "Discover an ERP data model, run EQL queries and manage records over a JWT-secured REST API.",
+      "repo": "Graphene-Lab/ErpTool",
+      "category": "erp",
+      "license": "AGPL-3.0",
+      "version": "1.26.12.03"
+    },
+    {
+      "name": "FreeCADTool",
+      "packageId": "Graphene.FreeCADTool",
+      "description": "Drive a running FreeCAD instance: parametric modeling, document lifecycle, STEP/STL/3MF import-export.",
+      "repo": "Graphene-Lab/FreeCADTool",
+      "category": "cad",
+      "license": "AGPL-3.0",
+      "version": "1.26.12.03"
+    },
+    {
+      "name": "LegalAssistantTool",
+      "packageId": "Graphene.LegalAssistantTool",
+      "description": "Retrieve in-force Italian code articles and case law, and produce a grounded legal opinion with citations.",
+      "repo": "Graphene-Lab/LegalAssistantTool",
+      "category": "legal",
+      "license": "Andrea Bruno License 1.4",
+      "version": "1.26.12.03"
+    },
+    {
+      "name": "MapTool",
+      "packageId": "Graphene.MapTool",
+      "description": "Geocode addresses, find places around a location and plan routes over OpenStreetMap services.",
+      "repo": "Graphene-Lab/MapTool",
+      "category": "maps",
+      "license": "AGPL-3.0",
+      "version": "1.26.12.03"
+    },
+    {
+      "name": "OdooTool",
+      "packageId": "Graphene.OdooTool",
+      "description": "Discover Odoo models, search and manage records, call model methods, read grouped aggregates.",
+      "repo": "Graphene-Lab/OdooTool",
+      "category": "erp",
+      "license": "AGPL-3.0",
+      "version": "1.26.11.09",
+      "install": "manual"
+    },
+    {
+      "name": "OfficeSupportTool",
+      "packageId": "Graphene.OfficeSupportTool",
+      "description": "Generate and update DOCX documents from HTML templates.",
+      "repo": "Graphene-Lab/OfficeSupportTool",
+      "category": "office",
+      "license": "AGPL-3.0",
+      "version": "1.26.12.03"
+    },
+    {
+      "name": "OfficeTool",
+      "packageId": "Graphene.OfficeTool",
+      "description": "Create and edit DOCX/XLSX/PPTX through a path-based document DOM: get, query, set, add, remove, validate.",
+      "repo": "Graphene-Lab/OfficeTool",
+      "category": "office",
+      "license": "AGPL-3.0",
+      "version": "1.26.12.03"
+    },
+    {
+      "name": "PodcastTool",
+      "packageId": "Graphene.PodcastTool",
+      "description": "Produce a narrated podcast episode from web and news-feed research.",
+      "repo": "Graphene-Lab/PodcastTool",
+      "category": "media",
+      "license": "AGPL-3.0",
+      "version": "1.26.10.26"
+    },
+    {
+      "name": "PowerBITool",
+      "packageId": "Graphene.PowerBITool",
+      "description": "Inspect and edit the semantic model of the running Power BI Desktop, run and validate DAX.",
+      "repo": "Graphene-Lab/PowerBITool",
+      "category": "business-intelligence",
+      "license": "AGPL-3.0",
+      "version": "1.26.09.27"
+    },
+    {
+      "name": "PresentationTool",
+      "packageId": "Graphene.PresentationTool",
+      "description": "Build and fix self-contained HTML presentation decks.",
+      "repo": "Graphene-Lab/PresentationTool",
+      "category": "presentations",
+      "license": "AGPL-3.0",
+      "version": "1.26.10.26"
+    },
+    {
+      "name": "SpreadsheetTool",
+      "packageId": "Graphene.SpreadsheetTool",
+      "description": "Create and edit XLSX workbooks: cells, ranges, styles, charts, tables.",
+      "repo": "Graphene-Lab/SpreadsheetTool",
+      "category": "spreadsheets",
+      "license": "AGPL-3.0",
+      "version": "1.26.10.26"
+    }
+  ]
+}
